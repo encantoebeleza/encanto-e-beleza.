@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conheça o Guia de Beleza e Autocuidado – Cuide de Você, da Encanto & Beleza.">
+  <title>Encanto & Beleza | Guia de Beleza e Autocuidado</title>
+  <style>
+    :root{--pink:#f8e8ee;--pink2:#efd0da;--rose:#956477;--gold:#b18a51;--ink:#59464d;--cream:#fffaf8}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.6}
+    .top{background:var(--pink);padding:18px 20px;text-align:center;border-bottom:1px solid var(--pink2)}
+    .brand{font-size:clamp(26px,5vw,38px);color:var(--gold);letter-spacing:1px;margin:0}
+    .tagline{margin:2px 0 0;color:var(--rose);font-style:italic;font-size:14px}
+    .hero{max-width:1050px;margin:38px auto;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+    .cover{min-height:360px;border:2px solid var(--gold);border-radius:18px;background:linear-gradient(145deg,#fffaf8,#f6dfe7);display:flex;align-items:center;justify-content:center;padding:26px;text-align:center;box-shadow:0 12px 35px #8a60701c}
+    .cover-inner{border:1px solid #c7a56f;border-radius:12px;padding:34px 18px;width:100%;background:#fffaf8b8}
+    .cover small{color:var(--gold);letter-spacing:3px;text-transform:uppercase}
+    .cover h2{font-size:clamp(27px,4vw,40px);line-height:1.15;color:var(--rose);margin:18px 0}
+    .cover p{color:var(--gold);font-style:italic}
+    h1,h2,h3{line-height:1.2}
+    h1{font-size:clamp(30px,5vw,46px);color:var(--rose);margin:0 0 14px}
+    .intro{font-size:18px}
+    .price{font-size:32px;color:var(--gold);font-weight:bold;margin:18px 0 4px}
+    .note{font:13px Arial,sans-serif;color:#796a6e}
+    .button{display:inline-block;margin-top:18px;padding:13px 22px;border-radius:999px;background:var(--rose);color:white;text-decoration:none;font: bold 15px Arial,sans-serif}
+    .button:hover{background:#795064}
+    section{max-width:900px;margin:0 auto 30px;padding:28px 24px}
+    section h2{text-align:center;color:var(--rose);font-size:29px}
+    .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .card{background:white;border:1px solid var(--pink2);border-radius:14px;padding:18px}
+    .card h3{color:var(--gold);margin:0 0 6px}
+    .closing{background:var(--pink);text-align:center;padding:35px 20px}
+    footer{text-align:center;padding:18px;font:12px Arial,sans-serif;color:#796a6e}
+    @media(max-width:700px){.hero{grid-template-columns:1fr;margin:15px auto}.cover{min-height:300px}.cards{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <p class="brand">Encanto &amp; Beleza</p>
+    <p class="tagline">Sua beleza, seu cuidado, seu encanto.</p>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="cover" role="img" aria-label="Capa ilustrativa rosa e dourada do guia de beleza e autocuidado">
+        <div class="cover-inner">
+          <small>Encanto &amp; Beleza</small>
+          <h2>Guia de Beleza<br>e Autocuidado</h2>
+          <p>Cuide de Você</p>
+          <small>Um momento para você</small>
+        </div>
+      </div>
+      <div>
+        <h1>Seu momento de cuidado começa aqui.</h1>
+        <p class="intro">Um guia digital com ideias simples para incluir o autocuidado na rotina, cuidar da pele e dos cabelos, conhecer a maquiagem para iniciantes e organizar seus momentos de bem-estar.</p>
+        <p class="price">R$ 19,90</p>
+        <p class="note">Preço planejado. Confirme as condições e o valor final antes de disponibilizar a compra.</p>
+        <a class="button" href="#conteudo">Conhecer o conteúdo</a>
+        <p class="note">A compra ainda não está habilitada. O checkout oficial será adicionado depois de configurado e revisado.</p>
+      </div>
+    </div>
+
+    <section id="conteudo">
+      <h2>O que você vai encontrar</h2>
+      <div class="cards">
+        <article class="card"><h3>01 · Descobrindo o autocuidado</h3><p>Entenda como pequenos hábitos podem fazer parte do seu dia.</p></article>
+        <article class="card"><h3>02 · Cuidados básicos com a pele</h3><p>Conheça uma rotina simples de cuidados diários.</p></article>
+        <article class="card"><h3>03 · Carinho e cuidados com os cabelos</h3><p>Ideias para cuidar dos fios e criar uma rotina prática.</p></article>
+        <article class="card"><h3>04 · Maquiagem para iniciantes</h3><p>Conheça etapas básicas para começar a explorar a maquiagem.</p></article>
+        <article class="card"><h3>05 · Higiene e organização pessoal</h3><p>Organize hábitos e itens de cuidado pessoal.</p></article>
+        <article class="card"><h3>06 · Bem-estar e autoestima</h3><p>Reserve espaço para atividades que fazem bem.</p></article>
+        <article class="card"><h3>07 · Montando sua rotina</h3><p>Planeje momentos de autocuidado que façam sentido para você.</p></article>
+        <article class="card"><h3>08 · Planner semanal</h3><p>Use o planner para organizar seus cuidados ao longo da semana.</p></article>
+      </div>
+    </section>
+
+    <div class="closing">
+      <h2>Um carinho para você.</h2>
+      <p>Cuide de si com carinho, leveza e respeito ao seu próprio ritmo.</p>
+      <strong style="color:var(--gold)">Encanto &amp; Beleza</strong>
+    </div>
+  </main>
+  <footer>© Encanto &amp; Beleza · Conteúdo educativo. Este site é uma apresentação do produto; a compra ainda não está ativada.</footer>
+</body>
+</html>

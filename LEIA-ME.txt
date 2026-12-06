@@ -1,0 +1,19 @@
+ENCANTO & BELEZA — SITE INICIAL
+
+Arquivos:
+- index.html: página inicial do site, responsiva para celular e computador.
+
+IMPORTANTE:
+- Esta é uma versão inicial de apresentação.
+- O botão ainda não realiza compras. Não adicione links de pagamento improvisados.
+- Antes de publicar, revise o conteúdo, confirme que tem direito de usar todos os textos e imagens e configure um checkout oficial conforme as regras da plataforma escolhida.
+- Não coloque endereço residencial, telefone pessoal, documentos, senhas ou dados bancários no site.
+- Peça a um responsável para acompanhar publicação, cadastro em plataformas, termos, privacidade e recebimentos quando necessário.
+
+Como visualizar:
+1. Extraia o arquivo ZIP.
+2. Abra a pasta e toque/clique em index.html.
+3. O navegador mostrará a página.
+
+Para publicar:
+Será necessário escolher um serviço de hospedagem e seguir as instruções da plataforma. A publicação ainda não foi feita.
